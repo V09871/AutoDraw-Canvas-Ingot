@@ -21,7 +21,7 @@ pip install pyautogui pillow
 
 1. Place an image named `logo.png` in the same directory as the script.
 2. Open your target drawing application (e.g., MS Paint).
-3. Select your drawing tool, brush size, and color.
+3. Select your drawing tool, brush size, and color(preferably darker colours).
 4. Adjust the coordinates in the script if necessary:
    * `canvas_origin_x`: Horizontal starting pixel.
    * `canvas_origin_y`: Vertical starting pixel.
@@ -32,7 +32,7 @@ pip install pyautogui pillow
 Run the script from your terminal:
 
 ```bash
-python main.py
+python autodraw.py
 ```
 
 After launching, you will have a **5-second countdown** to switch windows and bring your drawing canvas to the foreground.
